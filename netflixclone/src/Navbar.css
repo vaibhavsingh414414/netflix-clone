@@ -1,0 +1,13 @@
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://assets.nflxext.com/ffe/siteui/vlv3/ba53094c-3e3b-4789-94a6-baac10310f07/web/IN-en-20260420-TRIFECTA-perspective_52edec47-1b88-414a-bbbe-670f7229d886_large.jpg');
+    nav{
+        margin-top: -38px;
+        margin-left:108px;
+    }
+
+    .a{
+    display: flex;
+    margin-left: 750px;
+    margin-top: -85px;
+}
+}
